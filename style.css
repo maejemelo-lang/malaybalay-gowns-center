@@ -93,6 +93,7 @@ img {
     display: flex;
     align-items: center;
     gap: 32px;
+    border-line: var(--dark-red);
 }
 
 .main-nav a {
@@ -129,7 +130,7 @@ img {
     text-transform: uppercase;
     letter-spacing: 1px;
     color: var(--red);
-    border-bottom: 1px solid var(--gold);
+    border-bottom: 1px solid var(--dark-red);
     padding-bottom: 7px;
 }
 
